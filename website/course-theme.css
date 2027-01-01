@@ -1,14 +1,13 @@
-/* Course theme: the ink notebook look of Ceci’s library. The same file in every course; loads last, so it sets the look.
-   One palette for every course. Only the drawing (course-sketch.webp) is different. */
+/* Course theme, shared by every course (from the learning-to-course skill). Loads last, so it sets the look.
+   One light palette for all courses. The only choice is the title font, set on <html>:
+     data-title="plain"    Familjen Grotesk  data, technical, work       (default)
+     data-title="reading"  Newsreader        money, policy, history, ideas
+     data-title="hand"     Excalifont        playful or personal, only when the learner asks for it */
 @font-face { font-family: Excalifont; src: url(fonts/excalifont.woff2); font-display: swap; unicode-range: U+20-7E, U+A0-FF, U+2010-2026; }
-@font-face { font-family: TitleZh; src: url(fonts/title-zh-5.woff2); font-display: swap; unicode-range: U+6E90; }
-@font-face { font-family: TitleZh; src: url(fonts/title-zh-4.woff2); font-display: swap; unicode-range: U+7801; }
-@font-face { font-family: TitleZh; src: url(fonts/title-zh-8.woff2); font-display: swap; unicode-range: U+89E3; }
-@font-face { font-family: TitleZh; src: url(fonts/title-zh-1.woff2); font-display: swap; unicode-range: U+6790; }
 
 :root[data-course] {
   color-scheme: light;
-  --hand: Excalifont, TitleZh, 'PingFang SC', 'Noto Sans SC', 'Comic Sans MS', cursive;
+  --title: 'Familjen Grotesk', 'PingFang SC', 'Noto Sans SC', system-ui, sans-serif; --title-weight: 600; --title-track: -.015em;
   --sans: 'Nunito Sans', 'PingFang SC', 'Noto Sans SC', system-ui, sans-serif;
   --paper: #fbfaf6; --sheet: #fffdf8; --coral: #e2694e; --accent: #2b478f; --tint: #f5f0e2;
   --ink: #1d1b19; --soft: #57534c; --rule: #dcd8cd; --max-w: 1040px;
@@ -18,8 +17,11 @@
   --text-primary: var(--ink); --text-secondary: var(--soft); --text-muted: var(--soft); --color-text-secondary: var(--soft); --color-text-muted: var(--soft);
   --border: var(--rule); --border-light: var(--rule); --color-border: var(--rule); --shadow: transparent;
   --shadow-sm: none; --shadow-md: none; --shadow-lg: 0 10px 30px rgb(29 27 25 / .16);
-  --font-heading: var(--hand); --font-body: var(--sans); --text-xs: .875rem; --text-sm: .95rem; --text-base: 1.0625rem; --radius: 14px;
+  --font-heading: var(--title); --font-body: var(--sans); --text-xs: .875rem; --text-sm: .95rem; --text-base: 1.0625rem; --radius: 14px;
 }
+:root[data-title=reading] { --title: Newsreader, 'Songti SC', 'Noto Serif SC', Georgia, serif; --title-weight: 500; }
+:root[data-title=hand] { --title: Excalifont, 'PingFang SC', 'Noto Sans SC', 'Comic Sans MS', cursive; --title-weight: 400; --title-track: 0; }
+html[data-course] :is(h1, h2, h3, .week-subtitle) { letter-spacing: var(--title-track) !important; }
 html[data-course] { scroll-snap-type: none; scroll-padding-top: 72px; }
 html[data-course] body { background: var(--sheet); color: var(--ink); font: 400 17px/1.6 var(--sans); overflow-x: clip; }
 html[data-course] :is(button, input, textarea, select) { font-family: var(--sans); }
@@ -31,15 +33,16 @@ html[data-course] .container { max-width: calc(var(--max-w) + 40px); padding-inl
 html[data-course] .hero { background: var(--paper) radial-gradient(#d3d0c8 1.3px, transparent 1.5px) 0 0 / 24px 24px !important; border-bottom: 4px solid var(--ink); color: var(--ink); text-align: left; padding: 0 20px; }
 .hero-in { max-width: var(--max-w); margin: auto; display: grid; grid-template-columns: 1.25fr 1fr; gap: 40px; align-items: center; min-height: 380px; }
 .hero-in > div { padding-block: 44px; }
-html[data-course] .hero h1 { font: 400 clamp(40px, 5.6vw, 66px)/1.08 var(--hand); margin: 0; text-wrap: balance; letter-spacing: 0; }
+html[data-course] .hero h1 { font: var(--title-weight) clamp(40px, 5.6vw, 66px)/1.08 var(--title); margin: 0; text-wrap: balance; }
 html[data-course] .hero p { color: inherit; font-size: 18px; font-style: normal; font-family: var(--sans); line-height: 1.5; max-width: 52ch; margin: 16px 0 0; text-align: left; }
 html[data-course] .hero-tags { justify-content: flex-start; gap: 4px 20px; margin: 20px 0 0; }
 html[data-course] .hero-tag { background: none; border: 0; padding: 0; color: inherit; font-size: 16px; font-weight: 600; border-radius: 0; }
 html[data-course] .install-btn-hero { background: var(--accent); color: #fff; border-radius: 6px; min-height: 44px; margin-top: 24px; }
 .hero-art { align-self: center; justify-self: end; width: 100%; max-width: 430px; height: auto; display: block; }
-html[data-course] .hero h1::after { content: ""; display: block; width: min(300px, 80%); height: 7px; margin-top: 14px; border-radius: 5px 9px 4px 8px; background: var(--coral); transform: rotate(-.7deg); }
+html[data-title=hand] .hero h1::after { content: ""; display: block; width: min(300px, 80%); height: 7px; margin-top: 14px; border-radius: 5px 9px 4px 8px; background: var(--coral); transform: rotate(-.7deg); }
+.hero-in:not(:has(.hero-art)) { grid-template-columns: 1fr; min-height: 300px; }
 html[data-course] .hero-subtitle { color: var(--accent) !important; }
-.to-library { display: inline-block; color: inherit !important; font: 20px var(--hand); padding: 10px 0; margin-bottom: 14px; text-underline-offset: 5px; }
+.to-library { display: inline-block; color: inherit !important; font: 600 17px var(--sans); padding: 10px 0; margin-bottom: 14px; text-underline-offset: 5px; }
 
 /* Sections bar */
 html[data-course] .tab-nav { background: var(--sheet); border-bottom: 2px solid var(--ink); box-shadow: none; }
@@ -61,9 +64,9 @@ html[data-course] :is(.streak-cell, .day-dot).done { background: var(--accent); 
 
 /* Lesson list */
 html[data-course] main > .section { padding-block: 40px 72px; }
-html[data-course] .section-heading { font: 400 36px/1.1 var(--hand); border: 0; padding: 0; margin: 0 0 24px; }
+html[data-course] .section-heading { font: var(--title-weight) 36px/1.1 var(--title); border: 0; padding: 0; margin: 0 0 24px; }
 html[data-course] .week-section { margin-bottom: 48px; }
-html[data-course] :is(.week-section > h3, .week-subtitle) { font: 400 30px/1.15 var(--hand); color: var(--ink); border: 0; padding: 0; margin: 0 0 12px; text-transform: none; letter-spacing: 0; }
+html[data-course] :is(.week-section > h3, .week-subtitle) { font: var(--title-weight) 30px/1.15 var(--title); color: var(--ink); border: 0; padding: 0; margin: 0 0 12px; text-transform: none; letter-spacing: 0; }
 html[data-course] :is(.day-card, .week-module-card) { background: none; border: 0; border-top: 1px solid var(--rule); border-radius: 0; margin: 0; box-shadow: none; overflow: visible; }
 html[data-course] :is(.day-card, .week-module-card):last-child { border-bottom: 1px solid var(--rule); }
 html[data-course] :is(.day-card-header, .week-module-card-header) { padding: 0 12px; min-height: 60px; gap: 16px; background: none; border-radius: 8px; }
@@ -83,8 +86,8 @@ html[data-course] .week-subtab.active { color: var(--ink); border-bottom-color: 
 html[data-course] .module { background: none; padding: 32px 0; border: 0; }
 html[data-course] .module-embed { max-height: none; overflow: visible; padding-top: 24px; }
 html[data-course] :is(.module-inner, .module-embed) { max-width: 760px; margin-inline: auto; }
-html[data-course] :is(.module h2, .module-embed :is(h1, h2)) { font: 400 clamp(30px, 4vw, 42px)/1.1 var(--hand); margin: 0 0 20px; color: var(--ink); }
-html[data-course] :is(.module, .module-embed) h3 { font: 400 28px/1.2 var(--hand); margin: 48px 0 14px; color: var(--ink); border: 0; padding: 0; }
+html[data-course] :is(.module h2, .module-embed :is(h1, h2)) { font: var(--title-weight) clamp(30px, 4vw, 42px)/1.1 var(--title); margin: 0 0 20px; color: var(--ink); }
+html[data-course] :is(.module, .module-embed) h3 { font: var(--title-weight) 28px/1.2 var(--title); margin: 48px 0 14px; color: var(--ink); border: 0; padding: 0; }
 html[data-course] :is(.module, .module-embed) h4 { font: 700 19px/1.35 var(--sans); margin: 30px 0 8px; color: var(--ink); }
 html[data-course] :is(.module, .module-embed) p { margin-bottom: 1em; }
 html[data-course] :is(.module, .module-embed) :is(ul, ol):not([class]) { padding-left: 1.3em; margin-bottom: 1em; }
@@ -131,7 +134,7 @@ html[data-course] .diagram-grid { grid-template-columns: repeat(auto-fill, minma
 html[data-course] .diagram-card { border: 0; border-radius: 14px; background: var(--tint); }
 html[data-course] .diagram-card img { height: 300px; }
 html[data-course] .diagram-label { border: 0; font-size: 17px; }
-html[data-course] .resource-group h3 { font: 400 28px/1.2 var(--hand); color: var(--ink); margin-bottom: 8px; }
+html[data-course] .resource-group h3 { font: var(--title-weight) 28px/1.2 var(--title); color: var(--ink); margin-bottom: 8px; }
 html[data-course] .resource-text strong { font-size: 17px; }
 html[data-course] .resource-text span { font-size: 16px; }
 html[data-course] .module-nav-btn { background: var(--accent); color: #fff; border: 0; border-radius: 24px; min-height: 44px; padding: 0 20px; font-size: 16px; }
@@ -145,9 +148,6 @@ html[data-course] :is(.callout-accent, .callout-info, .callout-warning):not(:has
 html[data-course] .code-header, html[data-course] .code-header :is(.filename, .copy-btn, span) { color: #f1ede4; font-size: 14px; }
 html[data-course] .translation-code .code-header { background: var(--tint); }
 html[data-course] .translation-code .code-header, html[data-course] .translation-code .code-header * { color: var(--ink); }
-html[data-course=maths] .code-keyword { color: #9a4f22; }
-html[data-course=maths] .code-comment { color: #6b5f58; }
-html[data-course=threejs] .code-comment, html[data-course=threejs] pre [style*="#6c7086"] { color: #aaa5c6 !important; }
 html[data-course] .module :not(pre) > code, html[data-course] .module-embed :not(pre) > code { overflow-wrap: anywhere; }
 html[data-course] :is(.module, .module-embed) .flashcard-back code { background: rgb(255 255 255 / .18); color: #fff; }
 html[data-course] .module-embed .nav { display: none; }
@@ -173,6 +173,10 @@ html[data-course] .flow-packet { display: none; }
 html[data-course] .flow-step-label { font-size: 17px; color: var(--ink); }
 .intro { max-width: calc(var(--max-w) + 40px); margin: 32px auto 0 !important; padding: 0 20px; font-size: 19px; line-height: 1.5; }
 .intro-in { max-width: 62ch; display: block; }
+
+html[data-course=maths] .code-keyword { color: #9a4f22; }
+html[data-course=maths] .code-comment { color: #6b5f58; }
+html[data-course=threejs] .code-comment, html[data-course=threejs] pre [style*="#6c7086"] { color: #aaa5c6 !important; }
 
 @media (min-width: 1000px) { html[data-course] :is(.streak-grid, .day-grid) { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); } }
 @media (max-width: 720px) {
