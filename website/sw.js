@@ -1,11 +1,11 @@
-const CACHE_VERSION = 'ai-agent-v3';
+const CACHE_VERSION = 'ai-agent-v4';
 const STATIC_CACHE = `${CACHE_VERSION}-static`;
 const DYNAMIC_CACHE = `${CACHE_VERSION}-dynamic`;
 
 const STATIC_ASSETS = [
   './',
   './index.html',
-  './styles.css',
+  './styles.css', './course-theme.css', './course-theme.js',
   './main.js',
   './manifest.json',
   './icons/icon-192.png',

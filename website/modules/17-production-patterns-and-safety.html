@@ -11,7 +11,7 @@
   </div>
 
   <!-- Learning Objectives -->
-  <h3>🎯 Learning Objectives</h3>
+  <h3>Learning Objectives</h3>
   <div class="step-cards">
     <div class="step-card">
       <span class="step-num">1</span>
@@ -37,7 +37,7 @@
   </div>
 
   <!-- Watch -->
-  <h3>📺 Watch &amp; Read (40 min)</h3>
+  <h3>Watch &amp; Read (40 min)</h3>
   <div class="step-cards">
     <div class="step-card">
       <span class="step-num">📄</span>
@@ -63,7 +63,7 @@
   </div>
 
   <!-- Core Concepts -->
-  <h3>📚 Core Concepts</h3>
+  <h3>Core Concepts</h3>
 
   <div class="callout-warning">
     <span class="callout-icon">⚠️</span>
@@ -72,7 +72,7 @@
     </div>
   </div>
 
-  <h4>🏗️ The Five Production Safety Patterns</h4>
+  <h4>The Five Production Safety Patterns</h4>
 
   <div class="step-cards">
     <div class="step-card">
@@ -112,7 +112,7 @@
     </div>
   </div>
 
-  <h4>💬 Agent Hitting a Rate Limit — Fallback in Action</h4>
+  <h4>Agent Hitting a Rate Limit — Fallback in Action</h4>
 
   <p>Watch how a well-designed production agent handles a rate limit gracefully:</p>
 
@@ -158,7 +158,7 @@
 
   <p><strong>Graceful degradation:</strong> The agent didn't crash when it hit the limit. It adapted its strategy, delivered the best result it could with what it had, and told the user exactly what happened and what to do next.</p>
 
-  <h4>🔐 Safety Principles to Build By</h4>
+  <h4>Safety Principles to Build By</h4>
 
   <div class="callout-info">
     <span class="callout-icon">💡</span>
@@ -167,19 +167,19 @@
     </div>
   </div>
 
-  <h4>🚀 Development Agent vs Production Agent</h4>
+  <h4>Development Agent vs Production Agent</h4>
 
   <div class="flashcard">
     <div class="flashcard-inner">
       <div class="flashcard-front">
-        <h4>🧪 Development Agent</h4>
+        <h4>Development Agent</h4>
         <p>You're watching it. You can stop it manually. Costs are small. Data is fake or test data. Mistakes are learning opportunities.</p>
         <p><strong>What you skip:</strong> rate limits (annoying to test with), HITL (slows down iteration), detailed logging (noise during development).</p>
         <p style="font-size:2em;margin-top:12px">🧪</p>
         <p style="font-size:0.8em;color:var(--color-text-muted)">← Tap to flip →</p>
       </div>
       <div class="flashcard-back">
-        <h4>🏭 Production Agent</h4>
+        <h4>Production Agent</h4>
         <p>Nobody's watching. It runs autonomously on real data with real consequences. A bug can mean real money spent, real data deleted, real emails sent.</p>
         <p><strong>What you add:</strong> rate limits and cost caps, HITL for sensitive actions, full logging and monitoring, fallback paths for every failure mode, input validation and prompt injection defense.</p>
         <p style="font-size:2em;margin-top:12px">🏭</p>
@@ -189,7 +189,7 @@
   </div>
 
   <!-- Key Terms -->
-  <h3>📖 Key Terms</h3>
+  <h3>Key Terms</h3>
   <div class="term-grid" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px;">
     <div style="background:var(--color-accent-muted,#fdf3ee);padding:16px;border-radius:8px;border-left:3px solid var(--color-accent,#c4825a);">
       <strong style="color:var(--color-accent,#c4825a);">HITL (Human-in-the-Loop)</strong><br>
@@ -218,7 +218,7 @@
   </div>
 
   <!-- Quiz -->
-  <h3>📝 Quick Check</h3>
+  <h3>Quick Check</h3>
 
   <div class="quiz-card">
     <p class="quiz-question"><strong>Q1:</strong> An agent is about to send an email to 500 customers on behalf of a user. What should happen?</p>
@@ -239,7 +239,7 @@
   </div>
 
   <!-- Reflection -->
-  <h3>🤔 Reflection</h3>
+  <h3>Reflection</h3>
   <div class="reflection-card">
     <p>Think about the agent you've been building in this course. Which of the five production patterns (HITL, rate limiting, sandboxing, monitoring, graceful degradation) would be most important to add before trusting it with real tasks? What's the riskiest thing it could do if it went wrong?</p>
     <textarea class="reflection-input" placeholder="Write your thoughts here..."></textarea>
@@ -247,7 +247,7 @@
   </div>
 
   <!-- Checklist -->
-  <h3>✅ Before You Move On</h3>
+  <h3>Before You Move On</h3>
   <div class="checklist" style="margin-top:16px;">
     <label><input type="checkbox"> I can name all five production safety patterns and explain what each one does</label>
     <label><input type="checkbox"> I know which actions should always require human approval</label>

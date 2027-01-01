@@ -11,7 +11,7 @@
   </div>
 
   <!-- Learning Objectives -->
-  <h3>🎯 Learning Objectives</h3>
+  <h3>Learning Objectives</h3>
   <div class="step-cards">
     <div class="step-card">
       <span class="step-num">1</span>
@@ -44,7 +44,7 @@
   </div>
 
   <!-- Today's Activity -->
-  <h3>🛠️ Today's Activity (60 min)</h3>
+  <h3>Today's Activity (60 min)</h3>
   <div class="step-cards">
     <div class="step-card">
       <span class="step-num">1</span>
@@ -77,9 +77,9 @@
   </div>
 
   <!-- Core Concepts -->
-  <h3>📚 Core Concepts</h3>
+  <h3>Core Concepts</h3>
 
-  <h4>🤖 AutoGPT: The Pioneer</h4>
+  <h4>AutoGPT: The Pioneer</h4>
 
   <p><span class="term" data-definition="An early autonomous AI agent that uses GPT-4 as its brain and wraps it with tools, memory, and a goal-driven execution loop">AutoGPT</span> was one of the first systems to demonstrate that you could give an LLM an open-ended goal and let it figure out the steps itself. When it launched in early 2023, it became the fastest-growing GitHub repository in history.</p>
 
@@ -101,7 +101,7 @@
     </div>
   </div>
 
-  <h4>🧠 BabyAGI: Elegant Simplicity</h4>
+  <h4>BabyAGI: Elegant Simplicity</h4>
 
   <p><span class="term" data-definition="A minimal AI agent that uses a task queue, an LLM planner, and a vector database to pursue goals through a simple create-prioritize-execute loop">BabyAGI</span> was built as a thought experiment: what is the <em>minimum</em> architecture needed for an autonomous agent? The original codebase was under 200 lines of Python.</p>
 
@@ -133,7 +133,7 @@
 
   <p>The loop runs indefinitely (until you stop it or it runs out of budget). Each iteration makes the task list smarter. It's a beautiful example of emergent intelligence from simple rules.</p>
 
-  <h4>⚡ Claude Code: The Agent You're Already Using</h4>
+  <h4>Claude Code: The Agent You're Already Using</h4>
 
   <p>Here's something worth stopping to appreciate: <strong>Claude Code — the tool you're using right now — is an AI agent.</strong> It's not a chatbot. It doesn't just answer questions. It reads files, runs commands, edits code, searches your codebase, and loops until the task is done.</p>
 
@@ -146,7 +146,7 @@
     </div>
   </div>
 
-  <h4>💬 Inside an Agent's Inner Monologue</h4>
+  <h4>Inside an Agent's Inner Monologue</h4>
 
   <p>Here's a simulated AutoGPT inner monologue working on a real task. This is close to what actually happens inside the system prompt + response loop:</p>
 
@@ -195,19 +195,19 @@
 
   <p><strong>Notice the pattern:</strong> Plan → Search → Observe → Update plan → Search → Observe → Write. This is the PDA loop you learned in Day 2, running autonomously across many iterations.</p>
 
-  <h4>⚖️ Architecture Comparison</h4>
+  <h4>Architecture Comparison</h4>
 
   <div class="flashcard">
     <div class="flashcard-inner">
       <div class="flashcard-front">
-        <h4>🤖 AutoGPT</h4>
+        <h4>AutoGPT</h4>
         <p><strong>Core loop:</strong> Task manager creates sub-tasks → Execution loop picks tasks → Tool calls → Results stored in vector DB → Loop repeats</p>
         <p><strong>Key traits:</strong> Goal-oriented, many tools, vector memory, can spawn sub-agents, tends to drift on vague goals</p>
         <p><strong>Best for:</strong> Long research or execution tasks where you give a high-level goal and walk away</p>
         <p style="font-size:0.8em;color:var(--color-text-muted);margin-top:12px">← Tap to flip to BabyAGI →</p>
       </div>
       <div class="flashcard-back">
-        <h4>🧠 BabyAGI</h4>
+        <h4>BabyAGI</h4>
         <p><strong>Core loop:</strong> Execute top task → Create new tasks based on result → Prioritize task queue → Repeat</p>
         <p><strong>Key traits:</strong> Minimal code, three specialized sub-agents, emergent behavior, self-generating task list, runs indefinitely</p>
         <p><strong>Best for:</strong> Understanding agent architecture fundamentals — it's nearly a textbook implementation of the PDA loop</p>
@@ -217,7 +217,7 @@
   </div>
 
   <!-- Key Terminology -->
-  <h3>📖 Key Terms</h3>
+  <h3>Key Terms</h3>
   <div class="term-grid" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px;">
     <div style="background:var(--color-accent-muted,#fdf3ee);padding:16px;border-radius:8px;border-left:3px solid var(--color-accent,#c4825a);">
       <strong style="color:var(--color-accent,#c4825a);">AutoGPT</strong><br>
@@ -246,7 +246,7 @@
   </div>
 
   <!-- Quiz -->
-  <h3>📝 Quick Check</h3>
+  <h3>Quick Check</h3>
 
   <div class="quiz-card">
     <p class="quiz-question"><strong>Q1:</strong> What is the key architectural difference between AutoGPT and BabyAGI?</p>
@@ -267,7 +267,7 @@
   </div>
 
   <!-- Reflection -->
-  <h3>🤔 Reflection</h3>
+  <h3>Reflection</h3>
   <div class="reflection-card">
     <p>After exploring all three agents: which architecture surprised you most, and why? If you were building a personal assistant agent, which design principles from AutoGPT, BabyAGI, or Claude Code would you borrow — and what would you leave out?</p>
     <textarea class="reflection-input" placeholder="Write your thoughts here..."></textarea>
@@ -275,7 +275,7 @@
   </div>
 
   <!-- Checklist -->
-  <h3>✅ Before You Move On</h3>
+  <h3>Before You Move On</h3>
   <div class="checklist" style="margin-top:16px;">
     <label><input type="checkbox"> I read the AutoGPT architecture overview and watched a demo</label>
     <label><input type="checkbox"> I read the BabyAGI README and understand its three-agent loop</label>

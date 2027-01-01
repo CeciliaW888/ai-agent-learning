@@ -11,7 +11,7 @@
   </div>
 
   <!-- Learning Objectives -->
-  <h3>🎯 Learning Objectives</h3>
+  <h3>Learning Objectives</h3>
   <div class="step-cards">
     <div class="step-card">
       <span class="step-num">1</span>
@@ -37,7 +37,7 @@
   </div>
 
   <!-- Watch -->
-  <h3>📺 Watch First (35 min)</h3>
+  <h3>Watch First (35 min)</h3>
   <div class="step-cards">
     <div class="step-card">
       <span class="step-num">🎥</span>
@@ -63,9 +63,9 @@
   </div>
 
   <!-- Core Concepts -->
-  <h3>📚 Core Concepts</h3>
+  <h3>Core Concepts</h3>
 
-  <h4>🔑 The Key Insight: The LLM Doesn't Actually Call Functions</h4>
+  <h4>The Key Insight: The LLM Doesn't Actually Call Functions</h4>
 
   <p>Here's what surprises most beginners: when we say an agent "calls a tool," the <em>LLM itself</em> doesn't execute anything. It generates structured output — JSON — that describes <em>which</em> function to call and <em>with what arguments</em>. Your code then executes the actual function and sends the result back.</p>
 
@@ -78,7 +78,7 @@
     </div>
   </div>
 
-  <h4>📋 The Six Steps of Function Calling</h4>
+  <h4>The Six Steps of Function Calling</h4>
 
   <div class="step-cards">
     <div class="step-card">
@@ -125,7 +125,7 @@
     </div>
   </div>
 
-  <h4>🛠️ Watching the Loop in Action</h4>
+  <h4>Watching the Loop in Action</h4>
 
   <p>Here's a real tool-calling sequence as an agent tackles a task:</p>
 
@@ -162,7 +162,7 @@
 
   <p><strong>Notice:</strong> The agent called both tools in <em>parallel</em> — because neither result depended on the other. Modern LLMs can request multiple tool calls in a single response, which cuts latency significantly when tasks can run simultaneously.</p>
 
-  <h4>📝 What a Tool Schema Looks Like</h4>
+  <h4>What a Tool Schema Looks Like</h4>
 
   <p>Before an LLM can use a tool, it reads the schema to understand what the tool does and what inputs it needs. The description is the most critical part — the LLM uses it to decide <em>when</em> to call the tool. A vague description leads to unreliable tool use.</p>
 
@@ -173,7 +173,7 @@
     </div>
   </div>
 
-  <h4>✅ What Makes a Good Tool?</h4>
+  <h4>What Makes a Good Tool?</h4>
 
   <div class="step-cards">
     <div class="step-card">
@@ -214,19 +214,19 @@
   </div>
 
   <!-- Flashcard -->
-  <h4>🃏 Function Calling vs a Regular API Call</h4>
+  <h4>Function Calling vs a Regular API Call</h4>
 
   <div class="flashcard">
     <div class="flashcard-inner">
       <div class="flashcard-front">
-        <h4>🔧 Function Calling (LLM Tool Use)</h4>
+        <h4>Function Calling (LLM Tool Use)</h4>
         <p>The LLM <em>decides</em> when to call a function and what arguments to pass, based on the user's request and the tool's description. Your code executes the actual function and returns the result.</p>
         <p><em>The LLM drives the decision. Your code drives the execution.</em></p>
         <p style="font-size:2em;margin-top:12px">🤖 → 📋 → ⚙️ → 📨</p>
         <p style="font-size:0.8em;color:var(--color-text-muted)">← Tap to flip →</p>
       </div>
       <div class="flashcard-back">
-        <h4>🌐 Regular API Call</h4>
+        <h4>Regular API Call</h4>
         <p>Your code calls an API at a hardcoded point in the program flow. The call happens because you wrote it there — not because an LLM decided it was needed. No reasoning involved.</p>
         <p><em>Your code drives everything. The LLM isn't in the loop.</em></p>
         <p style="font-size:2em;margin-top:12px">⚙️ → 🌐 → 📨</p>
@@ -236,7 +236,7 @@
   </div>
 
   <!-- Key Terms -->
-  <h3>📖 Key Terms</h3>
+  <h3>Key Terms</h3>
   <div class="term-grid" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px;">
     <div style="background:var(--color-accent-muted,#fdf3ee);padding:16px;border-radius:8px;border-left:3px solid var(--color-accent,#c4825a);">
       <strong style="color:var(--color-accent,#c4825a);">Function Calling</strong><br>
@@ -265,7 +265,7 @@
   </div>
 
   <!-- Quiz -->
-  <h3>📝 Quick Check</h3>
+  <h3>Quick Check</h3>
 
   <div class="quiz-card">
     <p class="quiz-question"><strong>Q1:</strong> When an agent "calls a tool," who or what actually executes the function?</p>
@@ -286,7 +286,7 @@
   </div>
 
   <!-- Reflection -->
-  <h3>🤔 Reflection</h3>
+  <h3>Reflection</h3>
   <div class="reflection-card">
     <p>Imagine you're building a personal AI assistant for your own work. What three tools would you give it first? For each one, write a one-sentence description — the kind you'd put in the tool schema for the LLM to read.</p>
     <textarea class="reflection-input" placeholder="Write your thoughts here..."></textarea>
@@ -294,7 +294,7 @@
   </div>
 
   <!-- Checklist -->
-  <h3>✅ Before You Move On</h3>
+  <h3>Before You Move On</h3>
   <div class="checklist" style="margin-top:16px;">
     <label><input type="checkbox"> I can explain why the LLM doesn't execute functions directly</label>
     <label><input type="checkbox"> I can describe the 6-step function calling cycle from start to finish</label>

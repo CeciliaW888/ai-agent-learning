@@ -11,7 +11,7 @@
   </div>
 
   <!-- Learning Objectives -->
-  <h3>🎯 Learning Objectives</h3>
+  <h3>Learning Objectives</h3>
   <div class="step-cards">
     <div class="step-card">
       <span class="step-num">1</span>
@@ -37,9 +37,9 @@
   </div>
 
   <!-- Core Concepts -->
-  <h3>📚 Core Concepts</h3>
+  <h3>Core Concepts</h3>
 
-  <h4>🔍 Tracing Agent Reasoning with <code>verbose=True</code></h4>
+  <h4>Tracing Agent Reasoning with <code>verbose=True</code></h4>
 
   <p>The fastest way to start debugging is to turn on verbose output. This prints the full Thought → Action → Observation chain so you can see exactly what your agent is thinking at every step.</p>
 
@@ -50,7 +50,7 @@
     </div>
   </div>
 
-  <h4>🚨 The 5 Most Common Agent Bugs</h4>
+  <h4>The 5 Most Common Agent Bugs</h4>
 
   <div class="step-cards">
     <div class="step-card">
@@ -97,7 +97,7 @@
     </div>
   </div>
 
-  <h4>🛡️ Error Handling Pattern</h4>
+  <h4>Error Handling Pattern</h4>
 
   <p>Here's the standard error handling pattern that keeps your tools from failing silently. Notice how errors are returned as strings — so the LLM can read them and try something different:</p>
 
@@ -140,7 +140,7 @@ def search_web(query: str) -> str:
         logger.error(f"Search failed: {e}")
         return f"Error: Search failed — {str(e)}. Try rephrasing the query."</code></pre>
 
-  <h4>💬 A Debugging Session in Action</h4>
+  <h4>A Debugging Session in Action</h4>
 
   <p>Here's what it looks like when a developer reads an agent trace to diagnose a failure and fix it:</p>
 
@@ -181,12 +181,12 @@ def search_web(query: str) -> str:
     </div>
   </div>
 
-  <h4>🔄 No Error Handling vs Graceful Fallbacks</h4>
+  <h4>No Error Handling vs Graceful Fallbacks</h4>
 
   <div class="flashcard">
     <div class="flashcard-inner">
       <div class="flashcard-front">
-        <h4>💥 Agent with No Error Handling</h4>
+        <h4>Agent with No Error Handling</h4>
         <p>Tool throws a Python exception → agent crashes → user sees a stack trace or a hung process. No information about what went wrong or how to recover.</p>
         <p><em>Tool fails silently or crashes → agent spirals or loops → you have no idea why.</em></p>
         <p>Debugging this is painful because you can't tell where the failure originated.</p>
@@ -194,7 +194,7 @@ def search_web(query: str) -> str:
         <p style="font-size:0.8em;color:var(--color-text-muted)">← Tap to flip →</p>
       </div>
       <div class="flashcard-back">
-        <h4>🛡️ Agent with Graceful Fallbacks</h4>
+        <h4>Agent with Graceful Fallbacks</h4>
         <p>Tool catches errors and returns a descriptive string → agent reads the error → agent adapts its strategy (tries a different query, asks for clarification, or explains the problem).</p>
         <p><em>"Error: No results for 'xyzzy'. Try rephrasing." → Agent: "I couldn't find information on that — could you clarify what you're looking for?"</em></p>
         <p>Logging makes every step auditable after the fact.</p>
@@ -205,7 +205,7 @@ def search_web(query: str) -> str:
   </div>
 
   <!-- Key Terms -->
-  <h3>📖 Key Terms</h3>
+  <h3>Key Terms</h3>
   <div class="term-grid" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px;">
     <div style="background:var(--color-accent-muted,#fdf3ee);padding:16px;border-radius:8px;border-left:3px solid var(--color-accent,#c4825a);">
       <strong style="color:var(--color-accent,#c4825a);">Verbose Mode</strong><br>
@@ -234,7 +234,7 @@ def search_web(query: str) -> str:
   </div>
 
   <!-- Quiz -->
-  <h3>📝 Quick Check</h3>
+  <h3>Quick Check</h3>
 
   <div class="quiz-card">
     <p class="quiz-question"><strong>Q1:</strong> Your agent loops forever on one particular query. What should you check first?</p>
@@ -255,7 +255,7 @@ def search_web(query: str) -> str:
   </div>
 
   <!-- Reflection -->
-  <h3>🤔 Reflection</h3>
+  <h3>Reflection</h3>
   <div class="reflection-card">
     <p>Deliberately break your research agent. Try sending an empty query, a query in a language it doesn't expect, and an absurdly long message. Read the verbose trace for each. What did you discover? What would you fix first?</p>
     <textarea class="reflection-input" placeholder="What I broke, what I saw in the trace, and what I'd fix..."></textarea>
@@ -263,7 +263,7 @@ def search_web(query: str) -> str:
   </div>
 
   <!-- Next Steps -->
-  <h3>✅ Before You Move On</h3>
+  <h3>Before You Move On</h3>
   <div class="checklist" style="margin-top:16px;">
     <label><input type="checkbox"> I've run my agent with verbose=True and read through a full reasoning trace</label>
     <label><input type="checkbox"> All my tools have try/except and return clear error strings — no silent failures</label>

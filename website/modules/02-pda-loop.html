@@ -11,7 +11,7 @@
   </div>
 
   <!-- Learning Objectives -->
-  <h3>🎯 Learning Objectives</h3>
+  <h3>Learning Objectives</h3>
   <div class="step-cards">
     <div class="step-card">
       <span class="step-num">1</span>
@@ -37,7 +37,7 @@
   </div>
 
   <!-- Watch -->
-  <h3>📺 Watch First (30 min)</h3>
+  <h3>Watch First (30 min)</h3>
   <div class="step-cards">
     <div class="step-card">
       <span class="step-num">🎥</span>
@@ -56,9 +56,9 @@
   </div>
 
   <!-- Core Concepts -->
-  <h3>📚 Core Concepts</h3>
+  <h3>Core Concepts</h3>
 
-  <h4>🔍 Phase 1: Perceive</h4>
+  <h4>Phase 1: Perceive</h4>
 
   <p>Before an agent can do anything, it needs to understand its situation. The <span class="term" data-definition="The Perceive phase is when the agent receives and processes all inputs — user messages, tool results, memory contents, and environment state">Perceive phase</span> is when the agent takes in everything available to it:</p>
 
@@ -93,7 +93,7 @@
     </div>
   </div>
 
-  <h4>🤔 Phase 2: Decide</h4>
+  <h4>Phase 2: Decide</h4>
 
   <p>This is where the LLM does its work. Given everything it perceives, it reasons about what to do next:</p>
 
@@ -101,7 +101,7 @@
 
   <p>The <span class="term" data-definition="ReAct stands for Reason + Act. A prompting technique that tells the agent to write out its Thought before choosing an Action — making reasoning explicit and debuggable.">ReAct pattern</span> makes this explicit by prompting the agent to write out its reasoning (<strong>Thought:</strong>) before choosing an action (<strong>Action:</strong>). You'll implement this in Week 2.</p>
 
-  <h4>⚡ Phase 3: Act</h4>
+  <h4>Phase 3: Act</h4>
 
   <p>The agent executes whatever it decided — then the result feeds back into the next Perceive phase. Common actions:</p>
 
@@ -129,7 +129,7 @@
     </div>
   </div>
 
-  <h4>🔄 Watching the Full Loop in Action</h4>
+  <h4>Watching the Full Loop in Action</h4>
 
   <p>Here's a real PDA loop traced step by step: <em>"What's Apple's stock price and is it higher than last week?"</em></p>
 
@@ -175,19 +175,19 @@
 
   <p><strong>Three loops, two tool calls, one answer.</strong> The agent only stopped when it had everything it needed.</p>
 
-  <h4>📊 PDA vs ReAct — Same Thing, Different View</h4>
+  <h4>PDA vs ReAct — Same Thing, Different View</h4>
 
   <div class="flashcard">
     <div class="flashcard-inner">
       <div class="flashcard-front">
-        <h4>🔄 PDA Loop</h4>
+        <h4>PDA Loop</h4>
         <p><strong>Perceive → Decide → Act</strong></p>
         <p>The <em>architectural</em> view of how an agent works. Describes what's happening at a system level on each cycle.</p>
         <p style="font-size:0.85em;color:var(--color-text-secondary)">The theory — what's happening inside the agent.</p>
         <p style="font-size:0.8em;color:var(--color-text-muted);margin-top:12px">← Tap to flip →</p>
       </div>
       <div class="flashcard-back">
-        <h4>⚡ ReAct Pattern</h4>
+        <h4>ReAct Pattern</h4>
         <p><strong>Thought → Action → Observation</strong></p>
         <p>The <em>prompting technique</em> that implements the Decide phase. You write: "Always write your Thought before taking an Action."</p>
         <p style="font-size:0.85em;color:var(--color-text-secondary)">The practice — how you engineer the agent's reasoning.</p>
@@ -204,7 +204,7 @@
   </div>
 
   <!-- Key Terminology -->
-  <h3>📖 Key Terms</h3>
+  <h3>Key Terms</h3>
   <div class="term-grid" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px;">
     <div style="background:var(--color-accent-muted,#fdf3ee);padding:16px;border-radius:8px;border-left:3px solid var(--color-accent,#c4825a);">
       <strong style="color:var(--color-accent,#c4825a);">PDA Loop</strong><br>
@@ -229,7 +229,7 @@
   </div>
 
   <!-- Quiz -->
-  <h3>📝 Quick Check</h3>
+  <h3>Quick Check</h3>
 
   <div class="quiz-card">
     <p class="quiz-question"><strong>Q1:</strong> In the Perceive phase, what three types of input does an agent take in?</p>
@@ -250,7 +250,7 @@
   </div>
 
   <!-- Reflection -->
-  <h3>🤔 Reflection</h3>
+  <h3>Reflection</h3>
   <div class="reflection-card">
     <p>Think of a complex task you do regularly that requires multiple steps. Map it to the PDA loop: What do you "perceive" at each step? What decisions do you make? What actions do you take? How many loops does it take before you have a final answer?</p>
     <textarea class="reflection-input" placeholder="Write your thoughts here..."></textarea>
@@ -258,7 +258,7 @@
   </div>
 
   <!-- Next Steps -->
-  <h3>✅ Before You Move On</h3>
+  <h3>Before You Move On</h3>
   <div class="checklist" style="margin-top:16px;">
     <label><input type="checkbox"> I can explain all three PDA phases with examples</label>
     <label><input type="checkbox"> I understand why agents run multiple loops</label>

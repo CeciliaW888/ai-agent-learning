@@ -11,7 +11,7 @@
   </div>
 
   <!-- Learning Objectives -->
-  <h3>🎯 Learning Objectives</h3>
+  <h3>Learning Objectives</h3>
   <div class="step-cards">
     <div class="step-card">
       <span class="step-num">1</span>
@@ -37,7 +37,7 @@
   </div>
 
   <!-- Watch -->
-  <h3>📺 Watch &amp; Code (45 min)</h3>
+  <h3>Watch &amp; Code (45 min)</h3>
   <div class="step-cards">
     <div class="step-card">
       <span class="step-num">🎥</span>
@@ -56,9 +56,9 @@
   </div>
 
   <!-- Core Concepts -->
-  <h3>📚 Core Concepts</h3>
+  <h3>Core Concepts</h3>
 
-  <h4>🏗️ How Tool Calling Works</h4>
+  <h4>How Tool Calling Works</h4>
 
   <p>When you give an LLM a list of tools, it doesn't see the Python code — it sees a <strong>JSON schema</strong> for each tool: name, description, and parameter types. The LLM reads this schema and decides which tool to call and with what arguments. The framework runs the actual Python function, returns the result as an observation, and the LLM continues reasoning from there.</p>
 
@@ -100,7 +100,7 @@
     </div>
   </div>
 
-  <h4>📝 Defining Two Tools with <code>@tool</code></h4>
+  <h4>Defining Two Tools with <code>@tool</code></h4>
 
   <p>Here's how to define a search tool and a calculator in LangChain. Notice how the docstrings are written <em>for the LLM</em> — they explicitly say when to use each tool and what to avoid:</p>
 
@@ -164,7 +164,7 @@ def calculate(expression: str) -> str:
     except Exception:
         return f"Error: Could not evaluate '{expression}'. Check syntax."</code></pre>
 
-  <h4>💬 Watching the Agent Choose</h4>
+  <h4>Watching the Agent Choose</h4>
 
   <p>Here's an agent deciding which tool to use — notice how the descriptions drive the decision:</p>
 
@@ -210,12 +210,12 @@ def calculate(expression: str) -> str:
 
   <p><strong>The key:</strong> The agent used <code>search_web</code> for a real-time fact and <code>calculate</code> for arithmetic — because the descriptions made those boundaries unambiguous. This is why description quality matters more than almost anything else.</p>
 
-  <h4>📄 Schema vs Execution</h4>
+  <h4>Schema vs Execution</h4>
 
   <div class="flashcard">
     <div class="flashcard-inner">
       <div class="flashcard-front">
-        <h4>📄 Tool Definition (Schema)</h4>
+        <h4>Tool Definition (Schema)</h4>
         <p>What the LLM sees — the name, description, and parameter types injected into the system prompt. This is what determines whether the agent picks the right tool.</p>
         <p><em>"search_web: Search the internet for current, real-world information. Use for facts and news. Do NOT use for math."</em></p>
         <p>The description is the instruction manual — written for the model, not for Python.</p>
@@ -223,7 +223,7 @@ def calculate(expression: str) -> str:
         <p style="font-size:0.8em;color:var(--color-text-muted)">← Tap to flip →</p>
       </div>
       <div class="flashcard-back">
-        <h4>⚙️ Tool Execution (Runtime)</h4>
+        <h4>Tool Execution (Runtime)</h4>
         <p>What actually runs when the tool is called — the Python function, API calls, error handling, and return value. The LLM never sees this code; it only reads the string result that comes back.</p>
         <p><em>TavilyClient().search(query) → formatted string → returned as "observation"</em></p>
         <p>The engine under the hood — must be reliable and always return a clear, readable string.</p>
@@ -234,7 +234,7 @@ def calculate(expression: str) -> str:
   </div>
 
   <!-- Key Terms -->
-  <h3>📖 Key Terms</h3>
+  <h3>Key Terms</h3>
   <div class="term-grid" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px;">
     <div style="background:var(--color-accent-muted,#fdf3ee);padding:16px;border-radius:8px;border-left:3px solid var(--color-accent,#c4825a);">
       <strong style="color:var(--color-accent,#c4825a);">@tool decorator</strong><br>
@@ -263,7 +263,7 @@ def calculate(expression: str) -> str:
   </div>
 
   <!-- Quiz -->
-  <h3>📝 Quick Check</h3>
+  <h3>Quick Check</h3>
 
   <div class="quiz-card">
     <p class="quiz-question"><strong>Q1:</strong> Your agent keeps using <code>search_web</code> when it should use <code>calculate</code> for percentage questions. What's the most likely cause?</p>
@@ -284,7 +284,7 @@ def calculate(expression: str) -> str:
   </div>
 
   <!-- Reflection -->
-  <h3>🤔 Reflection</h3>
+  <h3>Reflection</h3>
   <div class="reflection-card">
     <p>Think of a task you do regularly — research, writing, data work, scheduling. Design 3 tools an agent would need to help with it. For each, write the name and a one-sentence description specific enough that an LLM would never confuse them with each other.</p>
     <textarea class="reflection-input" placeholder="Task: ...\nTool 1 — name: ... description: ...\nTool 2 — name: ... description: ...\nTool 3 — name: ... description: ..."></textarea>
@@ -292,7 +292,7 @@ def calculate(expression: str) -> str:
   </div>
 
   <!-- Next Steps -->
-  <h3>✅ Before You Move On</h3>
+  <h3>Before You Move On</h3>
   <div class="checklist" style="margin-top:16px;">
     <label><input type="checkbox"> I understand how the @tool decorator exposes a Python function to an LLM via JSON schema</label>
     <label><input type="checkbox"> I know why tool descriptions must be specific and mutually exclusive</label>

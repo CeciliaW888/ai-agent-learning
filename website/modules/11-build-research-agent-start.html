@@ -11,7 +11,7 @@
   </div>
 
   <!-- Learning Objectives -->
-  <h3>🎯 Learning Objectives</h3>
+  <h3>Learning Objectives</h3>
   <div class="step-cards">
     <div class="step-card">
       <span class="step-num">1</span>
@@ -44,7 +44,7 @@
   </div>
 
   <!-- Watch -->
-  <h3>📺 Watch First (30 min)</h3>
+  <h3>Watch First (30 min)</h3>
   <div class="step-cards">
     <div class="step-card">
       <span class="step-num">🎥</span>
@@ -63,9 +63,9 @@
   </div>
 
   <!-- Core Concepts -->
-  <h3>📚 Core Concepts</h3>
+  <h3>Core Concepts</h3>
 
-  <h4>🏗️ Project Structure — Why It Matters</h4>
+  <h4>Project Structure — Why It Matters</h4>
 
   <p>A well-structured agent separates tools, prompts, and agent wiring into their own files. This isn't over-engineering — it's the minimum structure that makes debugging possible.</p>
 
@@ -100,7 +100,7 @@
     </div>
   </div>
 
-  <h4>🔍 Why Tavily for Search?</h4>
+  <h4>Why Tavily for Search?</h4>
 
   <p>Your agent needs to search the web. <span class="term" data-definition="A search API purpose-built for AI agents — returns clean, structured text optimized for LLM consumption instead of HTML for human browsers">Tavily</span> is purpose-built for agents: it returns clean, structured text that LLMs can read directly. The Google Search API returns HTML designed for human browsers — scripts, ads, navigation — noise the LLM has to filter through before getting to facts.</p>
 
@@ -111,7 +111,7 @@
     </div>
   </div>
 
-  <h4>⚙️ Wiring Up the Agent</h4>
+  <h4>Wiring Up the Agent</h4>
 
   <p>Here's the core of <code>agent.py</code> — the moment tools, LLM, and prompt come together:</p>
 
@@ -149,7 +149,7 @@ def create_agent():
     </div>
   </div>
 
-  <h4>💬 Watching the Agent Process a Query</h4>
+  <h4>Watching the Agent Process a Query</h4>
 
   <p>Step through how the agent handles a real research request:</p>
 
@@ -200,14 +200,14 @@ def create_agent():
   <div class="flashcard">
     <div class="flashcard-inner">
       <div class="flashcard-front">
-        <h4>🌐 Google Search API</h4>
+        <h4>Google Search API</h4>
         <p>Returns links and HTML snippets designed for human browsers. Navigation, ads, and scripts come along for the ride — noise the LLM has to filter out.</p>
         <p>Expensive ($5 per 1,000 queries), requires billing setup, strict rate limits.</p>
         <p><em>Great for users browsing. Awkward for agents that need clean text.</em></p>
         <p style="font-size:0.8em;color:var(--color-text-muted)">← Tap to flip →</p>
       </div>
       <div class="flashcard-back">
-        <h4>🤖 Tavily Search API</h4>
+        <h4>Tavily Search API</h4>
         <p>Returns clean, extracted text from pages — exactly what an LLM needs. No HTML parsing required on your end.</p>
         <p>Free tier: 1,000 searches/month. Built from the ground up for AI agent use cases.</p>
         <p><em>The right tool for the job. Use Tavily for agents, Google for human-facing search.</em></p>
@@ -217,7 +217,7 @@ def create_agent():
   </div>
 
   <!-- Key Terms -->
-  <h3>📖 Key Terms</h3>
+  <h3>Key Terms</h3>
   <div class="term-grid" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px;">
     <div style="background:var(--color-accent-muted,#fdf3ee);padding:16px;border-radius:8px;border-left:3px solid var(--color-accent,#c4825a);">
       <strong style="color:var(--color-accent,#c4825a);">Tavily</strong><br>
@@ -246,7 +246,7 @@ def create_agent():
   </div>
 
   <!-- Quiz -->
-  <h3>📝 Quick Check</h3>
+  <h3>Quick Check</h3>
 
   <div class="quiz-card">
     <p class="quiz-question"><strong>Q1:</strong> Why is Tavily a better search tool for agents than the Google Search API?</p>
@@ -267,7 +267,7 @@ def create_agent():
   </div>
 
   <!-- Reflection -->
-  <h3>🤔 Reflection</h3>
+  <h3>Reflection</h3>
   <div class="reflection-card">
     <p>After building (or reading through) the research agent: what surprised you most about how it works? Was the hardest part the code, the prompt, or the tool design — and why?</p>
     <textarea class="reflection-input" placeholder="Write your thoughts here..."></textarea>
@@ -275,7 +275,7 @@ def create_agent():
   </div>
 
   <!-- Checklist -->
-  <h3>✅ Before You Move On</h3>
+  <h3>Before You Move On</h3>
   <div class="checklist" style="margin-top:16px;">
     <label><input type="checkbox"> Project directory created with the correct folder structure</label>
     <label><input type="checkbox"> Dependencies installed (langchain, langchain-openai, langgraph, tavily-python, beautifulsoup4)</label>

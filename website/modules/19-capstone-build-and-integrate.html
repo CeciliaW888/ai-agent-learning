@@ -11,7 +11,7 @@
   </div>
 
   <!-- Today's Build Goals -->
-  <h3>🎯 Today's Build Goals</h3>
+  <h3>Today's Build Goals</h3>
   <div class="step-cards">
     <div class="step-card">
       <span class="step-num">1</span>
@@ -58,9 +58,9 @@
   </div>
 
   <!-- Core Concepts -->
-  <h3>📚 Core Concepts</h3>
+  <h3>Core Concepts</h3>
 
-  <h4>🛡️ Why Agents Need Error Handling</h4>
+  <h4>Why Agents Need Error Handling</h4>
 
   <p>A multi-agent pipeline has more failure points than a single agent. Any one of these can fail: the LLM call, the web search, the webpage reader, the JSON parsing, the file write. Without error handling, one bad search result crashes the entire pipeline and loses all work done up to that point.</p>
 
@@ -71,7 +71,7 @@
     </div>
   </div>
 
-  <h4>💬 The Three Agents Collaborating</h4>
+  <h4>The Three Agents Collaborating</h4>
 
   <p>Here's a full pipeline run with the Research-to-Writer-to-Editor handoff — including a revision round:</p>
 
@@ -109,7 +109,7 @@
     </div>
   </div>
 
-  <h4>💰 Cost Tracking — Know What You're Spending</h4>
+  <h4>Cost Tracking — Know What You're Spending</h4>
 
   <p>Without cost tracking, a single test run can cost more than you expect. A <code>PipelineCostTracker</code> logs input and output tokens per agent so you can see exactly where money is going — and which agent is the most expensive.</p>
 
@@ -121,19 +121,19 @@
   </div>
 
   <!-- Flashcard -->
-  <h4>🔄 Isolated Agent vs. Pipeline Agent</h4>
+  <h4>Isolated Agent vs. Pipeline Agent</h4>
 
   <div class="flashcard">
     <div class="flashcard-inner">
       <div class="flashcard-front">
-        <h4>🤖 Agent Working in Isolation</h4>
+        <h4>Agent Working in Isolation</h4>
         <p>Receives input from a human. Returns output to a human. If it fails, the human notices immediately and retries. Error handling is optional — a human is in the loop catching mistakes.</p>
         <p><strong>Testing:</strong> Simple. Call the function, read the output, judge it yourself.</p>
         <p style="font-size:2em;margin-top:12px">🤖</p>
         <p style="font-size:0.8em;color:var(--color-text-muted)">← Tap to flip →</p>
       </div>
       <div class="flashcard-back">
-        <h4>🔗 Agent in a Pipeline</h4>
+        <h4>Agent in a Pipeline</h4>
         <p>Receives input from another agent. Returns output to another agent. If it fails silently, the next agent receives garbage — and may produce confident-sounding garbage in return. No human sees the failure until the end.</p>
         <p><strong>Testing:</strong> You must test the handoffs. What happens if research returns an empty string? What if the editor never writes "APPROVED"?</p>
         <p style="font-size:2em;margin-top:12px">🔗</p>
@@ -143,7 +143,7 @@
   </div>
 
   <!-- Key Terms -->
-  <h3>📖 Key Terms</h3>
+  <h3>Key Terms</h3>
   <div class="term-grid" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px;">
     <div style="background:var(--color-accent-muted,#fdf3ee);padding:16px;border-radius:8px;border-left:3px solid var(--color-accent,#c4825a);">
       <strong style="color:var(--color-accent,#c4825a);">Graceful Degradation</strong><br>
@@ -164,7 +164,7 @@
   </div>
 
   <!-- Debugging Checklist -->
-  <h3>🐛 Debugging Checklist</h3>
+  <h3>Debugging Checklist</h3>
 
   <div class="callout-info">
     <span class="callout-icon">📌</span>
@@ -185,7 +185,7 @@
   </div>
 
   <!-- Reflection -->
-  <h3>🤔 Reflection</h3>
+  <h3>Reflection</h3>
   <div class="reflection-card">
     <p>After running your pipeline on 3 different topics: Was the editor's feedback specific and useful? Did the writer actually address it? What's the most common failure mode you encountered — and how did you fix it?</p>
     <textarea class="reflection-input" placeholder="Notes from your 3 test runs — what worked, what broke, what surprised you..."></textarea>
@@ -193,7 +193,7 @@
   </div>
 
   <!-- Next Steps -->
-  <h3>✅ Before You Move On</h3>
+  <h3>Before You Move On</h3>
   <div class="checklist" style="margin-top:16px;">
     <label><input type="checkbox"> Every agent node is wrapped in error handling — the pipeline can't crash mid-run</label>
     <label><input type="checkbox"> Cost tracking shows me what each run costs by agent</label>

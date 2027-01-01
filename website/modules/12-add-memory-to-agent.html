@@ -11,7 +11,7 @@
   </div>
 
   <!-- Learning Objectives -->
-  <h3>🎯 Learning Objectives</h3>
+  <h3>Learning Objectives</h3>
   <div class="step-cards">
     <div class="step-card">
       <span class="step-num">1</span>
@@ -44,7 +44,7 @@
   </div>
 
   <!-- Watch -->
-  <h3>📺 Watch First (20 min)</h3>
+  <h3>Watch First (20 min)</h3>
   <div class="step-cards">
     <div class="step-card">
       <span class="step-num">🎥</span>
@@ -63,9 +63,9 @@
   </div>
 
   <!-- Core Concepts -->
-  <h3>📚 Core Concepts</h3>
+  <h3>Core Concepts</h3>
 
-  <h4>🗂️ Three Layers of Agent Memory</h4>
+  <h4>Three Layers of Agent Memory</h4>
 
   <p>Memory isn't one thing — it has layers, just like human memory. Today you'll build all three:</p>
 
@@ -93,7 +93,7 @@
     </div>
   </div>
 
-  <h4>🔗 Conversation Memory with MemorySaver</h4>
+  <h4>Conversation Memory with MemorySaver</h4>
 
   <p>LangGraph's <span class="term" data-definition="A checkpointing mechanism in LangGraph that stores conversation state so the agent can continue a conversation across multiple invocations using the same thread_id">MemorySaver</span> persists the conversation state. The <code>thread_id</code> is the key — same thread means the agent remembers:</p>
 
@@ -130,7 +130,7 @@ result2 = agent.invoke(
     </div>
   </div>
 
-  <h4>💾 Long-Term Memory with ChromaDB</h4>
+  <h4>Long-Term Memory with ChromaDB</h4>
 
   <p>Conversation memory disappears when you restart. <span class="term" data-definition="An open-source vector database that stores text as embeddings and supports semantic search — finding content by meaning, not exact keyword match">ChromaDB</span> persists research findings to disk so the agent can recall them in future sessions:</p>
 
@@ -188,7 +188,7 @@ def recall_research(query: str) -> str:
         )
     return f"Found {len(memories)} past findings:\n\n" + "\n\n".join(memories)</code></pre>
 
-  <h4>💬 Memory Across Three Conversation Turns</h4>
+  <h4>Memory Across Three Conversation Turns</h4>
 
   <p>Watch the agent use memory — checking past research before searching, then saving new findings:</p>
 
@@ -245,14 +245,14 @@ def recall_research(query: str) -> str:
   <div class="flashcard">
     <div class="flashcard-inner">
       <div class="flashcard-front">
-        <h4>📋 Stateless Agent (no memory)</h4>
+        <h4>Stateless Agent (no memory)</h4>
         <p>Every invocation is independent. The agent has no idea what was asked before — you have to repeat context every time.</p>
         <p><em>"What did we discuss yesterday?"</em> → Agent: "I don't have any record of previous conversations."</p>
         <p>Simple to build. Cheap to run. Frustrating to use for multi-step work.</p>
         <p style="font-size:0.8em;color:var(--color-text-muted)">← Tap to flip →</p>
       </div>
       <div class="flashcard-back">
-        <h4>🧠 Stateful Agent (with memory)</h4>
+        <h4>Stateful Agent (with memory)</h4>
         <p>Remembers the conversation, past research, and user preferences. Can build on prior work instead of starting from scratch every time.</p>
         <p><em>"What did we discuss yesterday?"</em> → Agent: "Yesterday we researched quantum computing — here are the key findings I saved..."</p>
         <p>More powerful. Requires thoughtful memory strategy — too much memory creates noise.</p>
@@ -269,7 +269,7 @@ def recall_research(query: str) -> str:
   </div>
 
   <!-- Key Terms -->
-  <h3>📖 Key Terms</h3>
+  <h3>Key Terms</h3>
   <div class="term-grid" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px;">
     <div style="background:var(--color-accent-muted,#fdf3ee);padding:16px;border-radius:8px;border-left:3px solid var(--color-accent,#c4825a);">
       <strong style="color:var(--color-accent,#c4825a);">MemorySaver</strong><br>
@@ -298,7 +298,7 @@ def recall_research(query: str) -> str:
   </div>
 
   <!-- Quiz -->
-  <h3>📝 Quick Check</h3>
+  <h3>Quick Check</h3>
 
   <div class="quiz-card">
     <p class="quiz-question"><strong>Q1:</strong> What does the <code>thread_id</code> control in LangGraph's memory system?</p>
@@ -319,7 +319,7 @@ def recall_research(query: str) -> str:
   </div>
 
   <!-- Reflection -->
-  <h3>🤔 Reflection</h3>
+  <h3>Reflection</h3>
   <div class="reflection-card">
     <p>Think about your own memory: how do you decide what's worth writing down vs. what to leave in your head? How does that map to what you'd have an agent store vs. discard? What would a good memory pruning strategy look like for your research agent?</p>
     <textarea class="reflection-input" placeholder="Write your thoughts here..."></textarea>
@@ -327,7 +327,7 @@ def recall_research(query: str) -> str:
   </div>
 
   <!-- Checklist -->
-  <h3>✅ Before You Move On</h3>
+  <h3>Before You Move On</h3>
   <div class="checklist" style="margin-top:16px;">
     <label><input type="checkbox"> MemorySaver added to agent and thread_id being passed in config</label>
     <label><input type="checkbox"> ChromaDB installed and PersistentClient initialized</label>

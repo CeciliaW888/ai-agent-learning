@@ -11,7 +11,7 @@
   </div>
 
   <!-- Today's Build Goals -->
-  <h3>🎯 Today's Build Goals</h3>
+  <h3>Today's Build Goals</h3>
   <div class="step-cards">
     <div class="step-card">
       <span class="step-num">1</span>
@@ -51,9 +51,9 @@
   </div>
 
   <!-- Core Concepts -->
-  <h3>📚 Core Concepts</h3>
+  <h3>Core Concepts</h3>
 
-  <h4>🗺️ The System Architecture</h4>
+  <h4>The System Architecture</h4>
 
   <p>The pipeline has four specialized roles. Each agent does one thing well and passes its output to the next through a shared state object.</p>
 
@@ -95,7 +95,7 @@
     </div>
   </div>
 
-  <h4>💬 The Coordinator in Action</h4>
+  <h4>The Coordinator in Action</h4>
 
   <p>Here's how the Coordinator routes work between sub-agents and tracks the pipeline through to completion:</p>
 
@@ -136,7 +136,7 @@
     </div>
   </div>
 
-  <h4>📁 Project Structure</h4>
+  <h4>Project Structure</h4>
 
   <p>Proper separation of concerns makes each piece independently testable and replaceable. Here's what you're building today:</p>
 
@@ -179,19 +179,19 @@
   </div>
 
   <!-- Flashcard -->
-  <h4>🔄 Single Agent vs. Multi-Agent Pipeline</h4>
+  <h4>Single Agent vs. Multi-Agent Pipeline</h4>
 
   <div class="flashcard">
     <div class="flashcard-inner">
       <div class="flashcard-front">
-        <h4>🔍 Week 2: Single Research Agent</h4>
+        <h4>Week 2: Single Research Agent</h4>
         <p>One agent does everything — searches, reads, synthesizes, and writes. Simple to build and debug. Works well for focused research summaries.</p>
         <p><strong>The limitation:</strong> When you ask it to research thoroughly <em>and</em> write engagingly <em>and</em> fact-check itself, quality drops across all three. One prompt can't optimize for everything at once.</p>
         <p style="font-size:2em;margin-top:12px">🤖</p>
         <p style="font-size:0.8em;color:var(--color-text-muted)">← Tap to flip →</p>
       </div>
       <div class="flashcard-back">
-        <h4>🏭 Week 3: Multi-Agent Pipeline</h4>
+        <h4>Week 3: Multi-Agent Pipeline</h4>
         <p>Each agent is a specialist with its own focused prompt. The Researcher only researches. The Writer only writes. The Editor only edits. Each is independently tunable.</p>
         <p><strong>The advantage:</strong> Specialization + quality gates. The Editor catches what the Writer missed. Revision loops create an improvement cycle. Much harder to build — but output quality jumps significantly for complex tasks.</p>
         <p style="font-size:2em;margin-top:12px">🏭</p>
@@ -201,7 +201,7 @@
   </div>
 
   <!-- Key Terms -->
-  <h3>📖 Key Terms</h3>
+  <h3>Key Terms</h3>
   <div class="term-grid" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px;">
     <div style="background:var(--color-accent-muted,#fdf3ee);padding:16px;border-radius:8px;border-left:3px solid var(--color-accent,#c4825a);">
       <strong style="color:var(--color-accent,#c4825a);">Coordinator / Supervisor</strong><br>
@@ -226,7 +226,7 @@
   </div>
 
   <!-- Project Plan Checklist -->
-  <h3>📋 Project Plan — Day 18</h3>
+  <h3>Project Plan — Day 18</h3>
 
   <div class="callout-info">
     <span class="callout-icon">📌</span>
@@ -251,7 +251,7 @@
   </div>
 
   <!-- Reflection -->
-  <h3>🤔 Reflection</h3>
+  <h3>Reflection</h3>
   <div class="reflection-card">
     <p>Before you start coding: sketch the pipeline on paper. What does each agent receive? What does it return? Where in the state does each piece of data live? Thinking this through now will save hours of debugging later.</p>
     <textarea class="reflection-input" placeholder="Write out each agent's inputs and outputs — and any edge cases you're already anticipating..."></textarea>
@@ -259,7 +259,7 @@
   </div>
 
   <!-- Next Steps -->
-  <h3>✅ Before You Move On</h3>
+  <h3>Before You Move On</h3>
   <div class="checklist" style="margin-top:16px;">
     <label><input type="checkbox"> I can explain why the Coordinator doesn't write content — just routes it</label>
     <label><input type="checkbox"> I understand what PipelineState is and why all agents share it</label>

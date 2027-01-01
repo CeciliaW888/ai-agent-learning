@@ -11,7 +11,7 @@
   </div>
 
   <!-- Learning Objectives -->
-  <h3>🎯 Learning Objectives</h3>
+  <h3>Learning Objectives</h3>
   <div class="step-cards">
     <div class="step-card">
       <span class="step-num">1</span>
@@ -44,7 +44,7 @@
   </div>
 
   <!-- Watch -->
-  <h3>📺 Watch First (30 min)</h3>
+  <h3>Watch First (30 min)</h3>
   <div class="step-cards">
     <div class="step-card">
       <span class="step-num">🎥</span>
@@ -70,9 +70,9 @@
   </div>
 
   <!-- Core Concepts -->
-  <h3>📚 Core Concepts</h3>
+  <h3>Core Concepts</h3>
 
-  <h4>🧬 The System Prompt is Your Agent's DNA</h4>
+  <h4>The System Prompt is Your Agent's DNA</h4>
 
   <p>A <span class="term" data-definition="Instructions prepended to every conversation that define the agent's identity, behavior, capabilities, and constraints — the agent's persistent 'operating manual'">system prompt</span> isn't just a greeting. It's the persistent set of rules the agent follows for every response. A well-structured system prompt has five sections:</p>
 
@@ -114,7 +114,7 @@
     </div>
   </div>
 
-  <h4>🔬 A Good System Prompt in Practice</h4>
+  <h4>A Good System Prompt in Practice</h4>
 
   <p>Here's a complete system prompt for a research assistant agent:</p>
 
@@ -157,7 +157,7 @@ Structure your responses with:
     </div>
   </div>
 
-  <h4>📸 Few-Shot Examples — Show, Don't Tell</h4>
+  <h4>Few-Shot Examples — Show, Don't Tell</h4>
 
   <p><span class="term" data-definition="Example interactions included in the prompt that demonstrate the exact behavior you want — how to use tools, how to structure responses, how to handle edge cases">Few-shot examples</span> are the most powerful technique for teaching agents HOW to work. Instead of describing a process, you show it:</p>
 
@@ -179,7 +179,7 @@ Now handle the user's actual request using this same approach.
 
   <p>Few-shot examples are like showing a new employee how things are done before they start. Much more effective than a page of rules.</p>
 
-  <h4>💬 Bad Prompt vs Good Prompt — The Real Difference</h4>
+  <h4>Bad Prompt vs Good Prompt — The Real Difference</h4>
 
   <p>See how the same agent behaves completely differently based on the quality of its system prompt:</p>
 
@@ -228,7 +228,7 @@ Now handle the user's actual request using this same approach.
 
   <p><strong>Same model. Same tools. Completely different behavior.</strong> The system prompt is that important.</p>
 
-  <h4>⚡ The ReAct Prompt Format</h4>
+  <h4>The ReAct Prompt Format</h4>
 
   <p><span class="term" data-definition="Reason + Act — a prompting format where the agent explicitly writes out its Thought, Action, and Observation at each step before giving a Final Answer">ReAct prompting</span> makes the agent's reasoning visible and structured. Every step follows the same pattern:</p>
 
@@ -264,19 +264,19 @@ Now handle the user's actual request using this same approach.
   </div>
 
   <!-- Flashcard -->
-  <h4>🃏 Vague System Prompt vs Precise System Prompt</h4>
+  <h4>Vague System Prompt vs Precise System Prompt</h4>
 
   <div class="flashcard">
     <div class="flashcard-inner">
       <div class="flashcard-front">
-        <h4>❌ Vague System Prompt</h4>
+        <h4>Vague System Prompt</h4>
         <p><em>"You are a helpful AI assistant. Use tools when needed. Be accurate and friendly."</em></p>
         <p><strong>Problems:</strong> No role definition. "When needed" is ambiguous — the agent guesses. No output format. No constraints. No few-shot examples. Results vary wildly between runs.</p>
         <p style="font-size:2em;margin-top:12px">❌</p>
         <p style="font-size:0.8em;color:var(--color-text-muted)">← Tap to flip →</p>
       </div>
       <div class="flashcard-back">
-        <h4>✅ Precise System Prompt</h4>
+        <h4>Precise System Prompt</h4>
         <p>Includes: specific role, tool list with use cases, step-by-step workflow, hard constraints (DO NOT...), output format with example, and at least one few-shot example showing the Thought/Action/Observation pattern.</p>
         <p><strong>Result:</strong> Consistent, predictable behavior. The agent knows exactly what to do, when to do it, and when to stop.</p>
         <p style="font-size:2em;margin-top:12px">✅</p>
@@ -286,7 +286,7 @@ Now handle the user's actual request using this same approach.
   </div>
 
   <!-- Key Terms -->
-  <h3>📖 Key Terms</h3>
+  <h3>Key Terms</h3>
   <div class="term-grid" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px;">
     <div style="background:var(--color-accent-muted,#fdf3ee);padding:16px;border-radius:8px;border-left:3px solid var(--color-accent,#c4825a);">
       <strong style="color:var(--color-accent,#c4825a);">System Prompt</strong><br>
@@ -315,7 +315,7 @@ Now handle the user's actual request using this same approach.
   </div>
 
   <!-- Quiz -->
-  <h3>📝 Quick Check</h3>
+  <h3>Quick Check</h3>
 
   <div class="quiz-card">
     <p class="quiz-question"><strong>Q1:</strong> Your agent keeps using the wrong tool — it searches the web when it should be doing math. What's the most likely cause?</p>
@@ -336,7 +336,7 @@ Now handle the user's actual request using this same approach.
   </div>
 
   <!-- Reflection -->
-  <h3>🤔 Reflection</h3>
+  <h3>Reflection</h3>
   <div class="reflection-card">
     <p>Think about an agent you'd like to build. Write a rough first draft of its system prompt — include at least an identity section and one constraint. Then ask yourself: what's the most likely way this agent could go wrong, and does your prompt prevent that?</p>
     <textarea class="reflection-input" placeholder="Write your thoughts here..."></textarea>
@@ -344,7 +344,7 @@ Now handle the user's actual request using this same approach.
   </div>
 
   <!-- Checklist -->
-  <h3>✅ Before You Move On</h3>
+  <h3>Before You Move On</h3>
   <div class="checklist" style="margin-top:16px;">
     <label><input type="checkbox"> I can name the five sections of a good agent system prompt</label>
     <label><input type="checkbox"> I understand what few-shot examples are and why they work</label>

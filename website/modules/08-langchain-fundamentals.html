@@ -11,7 +11,7 @@
   </div>
 
   <!-- Learning Objectives -->
-  <h3>🎯 Learning Objectives</h3>
+  <h3>Learning Objectives</h3>
   <div class="step-cards">
     <div class="step-card">
       <span class="step-num">1</span>
@@ -44,7 +44,7 @@
   </div>
 
   <!-- Watch -->
-  <h3>📺 Watch First (35 min)</h3>
+  <h3>Watch First (35 min)</h3>
   <div class="step-cards">
     <div class="step-card">
       <span class="step-num">🎥</span>
@@ -70,9 +70,9 @@
   </div>
 
   <!-- Core Concepts -->
-  <h3>📚 Core Concepts</h3>
+  <h3>Core Concepts</h3>
 
-  <h4>🧩 Why LangChain Exists</h4>
+  <h4>Why LangChain Exists</h4>
 
   <p>You <em>could</em> call the OpenAI API directly with raw Python — but you'd end up rebuilding the same plumbing in every project: prompt management, tool execution, conversation history, output parsing. <span class="term" data-definition="A Python and JavaScript framework that provides LLM abstractions, prompt templates, tool integration, agent loops, and memory systems for building AI applications">LangChain</span> handles all of that so you can focus on what your agent <em>does</em>, not how it talks to an API.</p>
 
@@ -85,7 +85,7 @@
     </div>
   </div>
 
-  <h4>⚙️ Environment Setup</h4>
+  <h4>Environment Setup</h4>
 
   <p>Before you build anything, you need a working Python environment. Run these commands in your terminal:</p>
 
@@ -119,7 +119,7 @@ print(response.content)
     </div>
   </div>
 
-  <h4>🔗 Building Block: Chains</h4>
+  <h4>Building Block: Chains</h4>
 
   <p>A <span class="term" data-definition="A linear pipeline in LangChain connecting components with the | operator — typically prompt → LLM → output parser — that executes in a fixed sequence">Chain</span> connects components like Unix pipes. The <code>|</code> operator does the work — each piece feeds its output into the next:</p>
 
@@ -143,7 +143,7 @@ result = chain.invoke({
 })
 print(result)  # clean string output, no extra formatting needed</code></pre>
 
-  <h4>🤖 Building Block: Agents</h4>
+  <h4>Building Block: Agents</h4>
 
   <p>An <span class="term" data-definition="An LLM in a decision loop that picks tools to call, observes their results, and repeats until the task is complete — implementing the ReAct pattern">Agent</span> is a chain that can loop. You give it tools, and the LLM decides what to call and when. <code>create_react_agent</code> from LangGraph gives you the full PDA loop in a single call:</p>
 
@@ -183,7 +183,7 @@ for message in result["messages"]:
     </div>
   </div>
 
-  <h4>💬 Watching a Chain Execute Step by Step</h4>
+  <h4>Watching a Chain Execute Step by Step</h4>
 
   <p>Here's what happens inside LangChain when you invoke an agent on a real request:</p>
 
@@ -232,7 +232,7 @@ for message in result["messages"]:
 
   <p><strong>The key insight:</strong> LangChain handles the loop automatically. You define the tools — it handles the back-and-forth between the LLM and those tools until the task is done.</p>
 
-  <h4>🔄 Chain vs Agent vs Graph</h4>
+  <h4>Chain vs Agent vs Graph</h4>
 
   <div class="step-cards">
     <div class="step-card">
@@ -259,12 +259,12 @@ for message in result["messages"]:
   </div>
 
   <!-- Flashcard -->
-  <h4>🃏 LangChain Chain vs LangChain Agent</h4>
+  <h4>LangChain Chain vs LangChain Agent</h4>
 
   <div class="flashcard">
     <div class="flashcard-inner">
       <div class="flashcard-front">
-        <h4>🔗 LangChain Chain</h4>
+        <h4>LangChain Chain</h4>
         <p>A fixed sequence of steps connected with <code>|</code>. Every invocation follows the same path: prompt → LLM → output parser.</p>
         <p><strong>Analogy:</strong> An assembly line — the product always goes through the same stations in the same order.</p>
         <p><strong>Use when:</strong> You know exactly what steps are needed and they don't change based on the input.</p>
@@ -272,7 +272,7 @@ for message in result["messages"]:
         <p style="font-size:0.8em;color:var(--color-text-muted)">← Tap to flip →</p>
       </div>
       <div class="flashcard-back">
-        <h4>🤖 LangChain Agent</h4>
+        <h4>LangChain Agent</h4>
         <p>A loop where the LLM decides what to do next. It picks tools, calls them, reads results, and decides whether to keep going or give a final answer.</p>
         <p><strong>Analogy:</strong> A freelancer — given a goal, they figure out the steps and adapt as they go.</p>
         <p><strong>Use when:</strong> The steps needed depend on the specific task or on the results of earlier steps.</p>
@@ -283,7 +283,7 @@ for message in result["messages"]:
   </div>
 
   <!-- Key Terms -->
-  <h3>📖 Key Terms</h3>
+  <h3>Key Terms</h3>
   <div class="term-grid" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px;">
     <div style="background:var(--color-accent-muted,#fdf3ee);padding:16px;border-radius:8px;border-left:3px solid var(--color-accent,#c4825a);">
       <strong style="color:var(--color-accent,#c4825a);">LangChain</strong><br>
@@ -312,7 +312,7 @@ for message in result["messages"]:
   </div>
 
   <!-- Quiz -->
-  <h3>📝 Quick Check</h3>
+  <h3>Quick Check</h3>
 
   <div class="quiz-card">
     <p class="quiz-question"><strong>Q1:</strong> You're building a pipeline that always summarizes a document in the same three steps. Which LangChain abstraction is the right fit?</p>
@@ -333,7 +333,7 @@ for message in result["messages"]:
   </div>
 
   <!-- Reflection -->
-  <h3>🤔 Reflection</h3>
+  <h3>Reflection</h3>
   <div class="reflection-card">
     <p>Think of a repetitive task you do regularly — researching something, transforming data, answering the same kinds of questions. Would a Chain or an Agent be the right abstraction to automate it? What tools would it need?</p>
     <textarea class="reflection-input" placeholder="Write your thoughts here..."></textarea>
@@ -341,7 +341,7 @@ for message in result["messages"]:
   </div>
 
   <!-- Checklist -->
-  <h3>✅ Before You Move On</h3>
+  <h3>Before You Move On</h3>
   <div class="checklist" style="margin-top:16px;">
     <label><input type="checkbox"> My environment is set up and <code>verify_setup.py</code> runs without errors</label>
     <label><input type="checkbox"> I can explain the difference between a Chain, an Agent, and a Graph</label>

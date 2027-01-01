@@ -11,7 +11,7 @@
   </div>
 
   <!-- Learning Objectives -->
-  <h3>🎯 Learning Objectives</h3>
+  <h3>Learning Objectives</h3>
   <div class="step-cards">
     <div class="step-card">
       <span class="step-num">1</span>
@@ -37,7 +37,7 @@
   </div>
 
   <!-- Watch -->
-  <h3>📺 Watch First (30 min)</h3>
+  <h3>Watch First (30 min)</h3>
   <div class="step-cards">
     <div class="step-card">
       <span class="step-num">🎥</span>
@@ -63,9 +63,9 @@
   </div>
 
   <!-- Core Concepts -->
-  <h3>📚 Core Concepts</h3>
+  <h3>Core Concepts</h3>
 
-  <h4>💬 Architecture 1: Chatbot</h4>
+  <h4>Architecture 1: Chatbot</h4>
 
   <p>A <span class="term" data-definition="An LLM that responds to one message at a time with no external tools, no retrieval step, and no looping. It answers from its training data alone.">chatbot</span> is the simplest architecture: the user sends a message, the LLM generates a reply, done. No tools, no external data, no loops — just one API call.</p>
 
@@ -78,7 +78,7 @@
     </div>
   </div>
 
-  <h4>📄 Architecture 2: RAG (Retrieval-Augmented Generation)</h4>
+  <h4>Architecture 2: RAG (Retrieval-Augmented Generation)</h4>
 
   <p><span class="term" data-definition="Retrieval-Augmented Generation — a system that searches a knowledge base for relevant documents and injects them into the LLM's prompt before generating a response. The model answers from real data, not just training.">RAG</span> adds a retrieval step before the LLM responds. When you ask a question, the system first searches a vector database for the most relevant documents, then hands those documents to the LLM as context. The model answers using that grounded information — not imagination.</p>
 
@@ -91,7 +91,7 @@
     </div>
   </div>
 
-  <h4>🤖 Architecture 3: Agent</h4>
+  <h4>Architecture 3: Agent</h4>
 
   <p>An agent wraps an LLM with tools, memory, and a reasoning loop. Instead of answering in one shot, it <em>thinks</em> about what steps to take, calls tools to gather information or act in the world, observes the results, and loops until the goal is complete.</p>
 
@@ -104,7 +104,7 @@
     </div>
   </div>
 
-  <h4>💬 Same Question, Three Architectures</h4>
+  <h4>Same Question, Three Architectures</h4>
 
   <p>Watch how each approach handles the same user question differently:</p>
 
@@ -139,7 +139,7 @@
     </div>
   </div>
 
-  <h4>⚖️ Architecture Comparison at a Glance</h4>
+  <h4>Architecture Comparison at a Glance</h4>
 
   <div class="step-cards">
     <div class="step-card">
@@ -168,19 +168,19 @@
     </div>
   </div>
 
-  <h4>🔀 Hybrid Approaches: The Real World</h4>
+  <h4>Hybrid Approaches: The Real World</h4>
 
   <p>Production systems rarely use just one approach. The most common hybrid is <strong>Agentic RAG</strong> — an agent that uses document retrieval as one of its many tools. It can search the web, run calculations, <em>and</em> query a knowledge base — deciding for each task which combination of tools is needed.</p>
 
   <p>Another common pattern is <strong>routing</strong>: an upfront classifier looks at the user's question and sends it to the cheapest system that can handle it — chatbot for simple questions, RAG for knowledge lookups, agent for complex multi-step tasks. This keeps costs reasonable while delivering full capability when it's actually needed.</p>
 
   <!-- Flashcard -->
-  <h4>🃏 RAG vs Agent — Know the Difference</h4>
+  <h4>RAG vs Agent — Know the Difference</h4>
 
   <div class="flashcard">
     <div class="flashcard-inner">
       <div class="flashcard-front">
-        <h4>📄 RAG System</h4>
+        <h4>RAG System</h4>
         <p>Retrieves relevant documents from a knowledge base, then generates a response grounded in those documents. Single-shot by design — one retrieval step, one LLM call, one answer.</p>
         <p><em>Strength:</em> Accurate, grounded answers from your own data. Simple to build and maintain.</p>
         <p><em>Limit:</em> Can't take actions, can't iterate, no multi-step reasoning, no real-time tools.</p>
@@ -188,7 +188,7 @@
         <p style="font-size:0.8em;color:var(--color-text-muted)">← Tap to flip →</p>
       </div>
       <div class="flashcard-back">
-        <h4>🤖 Agent</h4>
+        <h4>Agent</h4>
         <p>Reasons about what to do, calls tools (which can include retrieval), observes results, and loops until the task is complete. Multi-step by design.</p>
         <p><em>Strength:</em> Handles complex tasks, takes real-world actions, adapts based on what it discovers.</p>
         <p><em>Limit:</em> More expensive, slower, less predictable. Don't use it when RAG is enough.</p>
@@ -199,7 +199,7 @@
   </div>
 
   <!-- Key Terms -->
-  <h3>📖 Key Terms</h3>
+  <h3>Key Terms</h3>
   <div class="term-grid" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px;">
     <div style="background:var(--color-accent-muted,#fdf3ee);padding:16px;border-radius:8px;border-left:3px solid var(--color-accent,#c4825a);">
       <strong style="color:var(--color-accent,#c4825a);">RAG</strong><br>
@@ -228,7 +228,7 @@
   </div>
 
   <!-- Quiz -->
-  <h3>📝 Quick Check</h3>
+  <h3>Quick Check</h3>
 
   <div class="quiz-card">
     <p class="quiz-question"><strong>Q1:</strong> A company wants to build a bot that answers customer questions using their 500-page product manual. Which architecture fits best?</p>
@@ -249,7 +249,7 @@
   </div>
 
   <!-- Reflection -->
-  <h3>🤔 Reflection</h3>
+  <h3>Reflection</h3>
   <div class="reflection-card">
     <p>Think of an AI product you've used or heard about (Perplexity, Notion AI, a customer support bot, Claude, etc.). Based on today's lesson — is it a chatbot, RAG, agent, or hybrid? What clues gave it away?</p>
     <textarea class="reflection-input" placeholder="Write your thoughts here..."></textarea>
@@ -257,7 +257,7 @@
   </div>
 
   <!-- Checklist -->
-  <h3>✅ Before You Move On</h3>
+  <h3>Before You Move On</h3>
   <div class="checklist" style="margin-top:16px;">
     <label><input type="checkbox"> I can explain the difference between chatbot, RAG, and agent in one sentence each</label>
     <label><input type="checkbox"> I understand when each architecture is the right choice</label>
