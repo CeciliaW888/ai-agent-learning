@@ -24,7 +24,7 @@ html[data-course] { scroll-snap-type: none; scroll-padding-top: 72px; }
 html[data-course] body { background: #fff; color: var(--ink); font: 400 17px/1.6 var(--sans); overflow-x: clip; }
 html[data-course] :is(button, input, textarea, select) { font-family: var(--sans); }
 html[data-course] :focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
-html[data-course] main { overflow-wrap: anywhere; }
+html[data-course] main { overflow-wrap: break-word; }
 html[data-course] .container { max-width: calc(var(--max-w) + 40px); padding-inline: 20px; }
 
 /* Opening: one title, one drawing */
@@ -137,9 +137,45 @@ html[data-course] .module-nav-btn { background: var(--accent); color: #fff; bord
 html[data-course] .module-nav-btn.secondary { background: var(--tint); color: var(--ink); }
 html[data-course] footer { border-top: 1px solid var(--rule); color: var(--soft); font-size: 15px; }
 
+/* Lessons load after the page does, so nothing may wait for a scroll effect to become visible */
+html[data-course] .animate-in { opacity: 1; transform: none; }
+html[data-course] .section .module { max-width: 760px; margin-inline: auto; }
+html[data-course] :is(.callout-accent, .callout-info, .callout-warning):not(:has(> .callout-content)) { display: block; }
+html[data-course] .code-header, html[data-course] .code-header :is(.filename, .copy-btn, span) { color: #e4e0f5; font-size: 14px; }
+html[data-course] .translation-code .code-header { background: var(--tint); }
+html[data-course] .translation-code .code-header, html[data-course] .translation-code .code-header * { color: var(--ink); }
+html[data-course=maths] .code-keyword { color: #9a4f22; }
+html[data-course=maths] .code-comment { color: #6b5f58; }
+html[data-course=threejs] .code-comment, html[data-course=threejs] pre [style*="#6c7086"] { color: #aaa5c6 !important; }
+html[data-course] .module :not(pre) > code, html[data-course] .module-embed :not(pre) > code { overflow-wrap: anywhere; }
+html[data-course] :is(.module, .module-embed) .flashcard-back code { background: rgb(255 255 255 / .18); color: #fff; }
+html[data-course] .module-embed .nav { display: none; }
+html[data-course] .module-embed h2 { font-size: clamp(28px, 3.6vw, 36px) !important; }
+html[data-course] .module-embed h3 { font-size: 23px; margin-top: 34px; }
+html[data-course] .section.terminology { max-height: none; overflow: visible; }
+html[data-course] .terminology .flashcard-inner { display: grid; min-height: 160px; }
+html[data-course] .terminology :is(.flashcard-front, .flashcard-back) { position: static; grid-area: 1 / 1; }
+html[data-course] .flashcard + .flashcard { margin-top: 16px; }
+html[data-course] pre { position: relative; }
+html[data-course] .copy-btn-overlay { position: absolute; inset: 8px 8px auto auto; min-height: 32px; padding: 0 12px; border: 0; border-radius: 8px; background: #3a3360; color: #fff; font-size: 14px; opacity: 1; }
+html[data-course] pre:has(> .copy-btn-overlay) { padding-top: 48px; }
+html[data-course] .code-block:has(.copy-btn) .copy-btn-overlay { display: none; }
+html[data-course] .code-block:has(.copy-btn) pre { padding-top: 16px; }
+html[data-course] :is(.module, .module-inner, .module-embed) > pre { border-radius: 14px; }
+html[data-course] :is(.chat-controls, .flow-controls, .flashcard-controls) button, html[data-course] :is(.save-reflection, .code-header .copy-btn) { min-height: 44px; min-width: 44px; font-size: 15px; }
+html[data-course] .checklist input { width: 22px; height: 22px; vertical-align: -5px; }
+html[data-course] :is(.flashcard p, .flashcard dt, .flashcard dd, figcaption, .term-card dt) { font-size: 15px; }
+html[data-course] .step-number { display: inline-grid; place-items: center; flex: none; width: 32px; height: 32px; border-radius: 50%; background: var(--accent); color: #fff; font-size: 16px; font-weight: 700; }
+html[data-course] .flow-actor { border-color: var(--rule); background: #fff; }
+html[data-course] .flow-actor.active { border-color: var(--accent); background: var(--accent); color: #fff; transform: none; }
+html[data-course] .flow-packet { display: none; }
+html[data-course] .flow-step-label { font-size: 17px; color: var(--ink); }
+.intro { max-width: calc(var(--max-w) + 40px); margin: 32px auto 0 !important; padding: 0 20px; font-size: 19px; line-height: 1.5; }
+.intro-in { max-width: 62ch; display: block; }
+
 @media (min-width: 1000px) { html[data-course] :is(.streak-grid, .day-grid) { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); } }
 @media (max-width: 720px) {
-  html[data-course=software] .hero-art { max-height: 130px; }
+  html[data-course] .diagram-card img { height: auto; max-height: 300px; }
   .hero-in { grid-template-columns: 1fr; gap: 0; min-height: 0; }
   .hero-in > div { padding-block: 20px 8px; }
   .hero-art { max-height: 210px; }
