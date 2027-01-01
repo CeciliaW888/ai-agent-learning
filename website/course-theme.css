@@ -1,9 +1,9 @@
 /* Course theme. The same file in every course; loads last, so it sets the look.
    Each course only changes the five colours below. They match its cover in Ceci’s library. */
-:root[data-course] { --band: #2b2367; --band-ink: #fff; --pop: #f2c14e; --accent: #2b2367; --tint: #f3f2f9; }
-:root[data-course=software] { --band: #b5452e; --pop: #ffd9a0; --accent: #a33a24; --tint: #fbf3f0; }
+:root[data-course] { --band: #c9cff5; --band-ink: #2b2367; --pop: #e2533a; --accent: #2b2367; --tint: #f3f2f9; }
+:root[data-course=software] { --band: #b5452e; --band-ink: #fff; --pop: #ffd9a0; --accent: #a33a24; --tint: #fbf3f0; }
 :root[data-course=maths]    { --band: #8fb8de; --band-ink: #14233f; --pop: #14233f; --accent: #1f4f80; --tint: #eff5fb; }
-:root[data-course=threejs]  { --band: #16122e; --pop: #e0a399; --accent: #94463b; --tint: #f6f3f6; }
+:root[data-course=threejs]  { --band: #f3c3b4; --band-ink: #2c1630; --pop: #b5452e; --accent: #94463b; --tint: #f6f3f6; }
 :root[data-course="3d-ai"]  { --band: #dcd3f2; --band-ink: #2b2367; --pop: #e2533a; --accent: #5a44a8; --tint: #f6f3fc; }
 :root[data-course=claude]   { --band: #efe6dc; --band-ink: #2b2367; --pop: #c9553d; --accent: #a8432c; --tint: #f8f4ef; }
 
@@ -28,7 +28,7 @@ html[data-course] main { overflow-wrap: break-word; }
 html[data-course] .container { max-width: calc(var(--max-w) + 40px); padding-inline: 20px; }
 
 /* Opening: one title, one drawing */
-html[data-course] .hero { background: var(--band); color: var(--band-ink); text-align: left; padding: 0 20px; }
+html[data-course] .hero { background: var(--band) !important; color: var(--band-ink); text-align: left; padding: 0 20px; }
 .hero-in { max-width: var(--max-w); margin: auto; display: grid; grid-template-columns: 1.25fr 1fr; gap: 40px; align-items: center; min-height: 380px; }
 .hero-in > div { padding-block: 44px; }
 html[data-course] .hero h1 { font: 400 clamp(38px, 5.6vw, 64px)/1.04 var(--serif); margin: 0; text-wrap: balance; letter-spacing: 0; }
