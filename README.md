@@ -1,13 +1,17 @@
-🌐 English | [中文](README.zh.md)
+<p align="center">
+  <a href="https://ceciliaw888.github.io/ai-agent-learning/"><img src="assets/readme/header.webp" width="100%" alt="AI Agent Learning: the course home page"></a>
+</p>
 
-# 🤖 AI Agent Learning — 21-Day Course
+English | [中文](README.zh.md)
 
 > **From AI user → AI agent builder in 3 weeks**
 > 1 hour/day • Video-heavy • Hands-on projects • Build in public
 
-[![PWA Ready](https://img.shields.io/badge/PWA-Ready-c4825a)](https://CeciliaW888.github.io/ai-agent-learning/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
-[![Days](https://img.shields.io/badge/Course-21_Days-blue.svg)](#course-map)
+### **[Open the course →](https://ceciliaw888.github.io/ai-agent-learning/)**
+
+```text
+https://ceciliaw888.github.io/ai-agent-learning/
+```
 
 ## About This Course
 
@@ -30,7 +34,7 @@ By the end of this course, you will be able to:
 - Design and implement a multi-agent content pipeline (Research → Writer → Editor)
 - Apply production patterns: human-in-the-loop, rate limiting, sandboxing, and monitoring
 
-## 📊 Progress Dashboard
+## Progress Dashboard
 
 | Week | Theme | Status | Days Done |
 |------|-------|--------|-----------|
@@ -40,7 +44,7 @@ By the end of this course, you will be able to:
 
 **Overall:** `░░░░░░░░░░░░░░░░░░░░` 0/21 days
 
-## 🗺️ Course Map
+## Course Map
 
 ### Week 1: Foundations (Days 1-7)
 *What are agents? How do they think? How are they different from chatbots?*
@@ -81,7 +85,7 @@ By the end of this course, you will be able to:
 | 20 | [Capstone: Polish & Deploy](week-03/day-20-capstone-polish.md) | 60 min | 💻 Project Finish |
 | 21 | [Course Review](week-03/day-21-course-review.md) | 60 min | 📝 Reflect + 📱 Share |
 
-## 🚀 Get Started
+## Get Started
 
 ### Learn Online
 
@@ -109,7 +113,7 @@ start website/index.html     # Windows
 2. Click the "Install" icon in the address bar, or the **📲 Install App** button on the page
 3. Once installed, open from your desktop or home screen — works offline
 
-## 📦 Deploy
+## Deploy
 
 ### Step 1: Push to Your Own GitHub
 1. [Create a new repository](https://github.com/new) on GitHub (name it `ai-agent-learning`)
@@ -132,7 +136,7 @@ git push -u origin main
 3. Framework: Other
 4. Deploy!
 
-## 📁 Repo Structure
+## Repo Structure
 
 ```
 ai-agent-learning/
@@ -156,7 +160,7 @@ ai-agent-learning/
     └── icons/
 ```
 
-## 🎥 Key Video Resources
+## Key Video Resources
 
 ### Free Video Courses
 - [AI Agents in LangGraph](https://www.deeplearning.ai/short-courses/ai-agents-in-langgraph/) — DeepLearning.AI (Free, ~2 hours)
@@ -173,7 +177,7 @@ ai-agent-learning/
 - [LLM Powered Autonomous Agents](https://lilianweng.github.io/posts/2023-06-23-agent/) — Lilian Weng
 - [Building Effective Agents](https://www.anthropic.com/engineering/building-effective-agents) — Anthropic
 
-## 🛠️ Projects
+## Projects
 
 | Week | Project | Skills |
 |------|---------|--------|
@@ -183,7 +187,5 @@ ai-agent-learning/
 ## License
 
 MIT — feel free to fork and build your own course.
-
----
 
 *Built with ❤️ for learning AI agents, one hour at a time.*

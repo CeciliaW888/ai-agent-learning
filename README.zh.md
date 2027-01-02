@@ -1,13 +1,17 @@
-🌐 [English](README.md) | 中文
+<p align="center">
+  <a href="https://ceciliaw888.github.io/ai-agent-learning/"><img src="assets/readme/header.webp" width="100%" alt="AI Agent Learning: the course home page"></a>
+</p>
 
-# 🤖 AI Agent 学习之旅 — 21天课程
+[English](README.md) | 中文
 
 > **从 AI 用户 → AI Agent 开发者，只需3周**
 > 每天1小时 • 以视频为主 • 动手实践项目 • 公开学习
 
-[![PWA Ready](https://img.shields.io/badge/PWA-Ready-c4825a)](https://CeciliaW888.github.io/ai-agent-learning/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
-[![Days](https://img.shields.io/badge/Course-21_Days-blue.svg)](#课程大纲)
+### **[打开课程 →](https://ceciliaw888.github.io/ai-agent-learning/)**
+
+```text
+https://ceciliaw888.github.io/ai-agent-learning/
+```
 
 ## 关于本课程
 
@@ -30,7 +34,7 @@
 - 设计并实现多Agent内容流水线（研究 → 写作 → 编辑）
 - 应用生产级模式：人机协作、速率限制、沙箱隔离和监控
 
-## 📊 学习进度
+## 学习进度
 
 | 周次  | 主题        | 状态      | 完成天数 |
 | ----- | ----------- | --------- | -------- |
@@ -40,9 +44,7 @@
 
 **总进度：** `░░░░░░░░░░░░░░░░░░░░` 0/21 天
 
----
-
-## 🗺️ 课程大纲
+## 课程大纲
 
 ### 第1周：基础入门（第1-7天）
 
@@ -86,9 +88,7 @@ _多 Agent 系统、生产级模式，以及你的毕业项目。_
 | 20   | [毕业项目：优化与部署](week-03/day-20-capstone-polish.md)    | 60 分钟 | 💻 项目完成       |
 | 21   | [课程总结](week-03/day-21-course-review.md)   | 60 分钟 | 📝 复盘 + 📱 分享 |
 
----
-
-## 🎥 核心视频资源
+## 核心视频资源
 
 ### 课程
 
@@ -103,9 +103,7 @@ _多 Agent 系统、生产级模式，以及你的毕业项目。_
 - **LearnThatStack** — AI Agent 原理解析
 - **LangChain YouTube** — 官方教程与实操演示
 
----
-
-## 🛠️ 实战项目
+## 实战项目
 
 | 项目           | 周次 | 描述                             |
 | -------------- | ---- | -------------------------------- |
@@ -113,9 +111,7 @@ _多 Agent 系统、生产级模式，以及你的毕业项目。_
 | 搜索 Agent     | 2    | LangChain + 搜索工具 Agent       |
 | 内容生产流水线 | 3    | 多 Agent 内容创作系统            |
 
----
-
-## 📁 仓库结构
+## 仓库结构
 
 ```
 ai-agent-learning/
@@ -139,9 +135,7 @@ ai-agent-learning/
     └── icons/
 ```
 
----
-
-## 🚀 快速开始
+## 快速开始
 
 ### 在线学习
 
@@ -169,7 +163,7 @@ start website/index.html     # Windows
 2. 点击地址栏中的"安装"图标，或页面上的 **📲 安装应用** 按钮
 3. 安装后，从桌面或主屏幕直接打开 — 支持离线访问
 
-## 📦 部署
+## 部署
 
 ### 第一步：推送到你自己的 GitHub
 
@@ -195,9 +189,5 @@ git push -u origin main
 2. Root Directory：`website`
 3. Framework：Other
 4. 点击部署！
-
----
-
----
 
 _用 ❤️ 打造，每天一小时，一起学习 AI Agent。_
